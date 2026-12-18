@@ -1,0 +1,35 @@
+/* Estilos complementares (independentes do build do Tailwind). */
+
+html { font-size: 17px; }
+body { -webkit-font-smoothing: antialiased; }
+
+:focus-visible { outline: 3px solid #D9AF0D; outline-offset: 2px; }
+
+/* Textos formatados (notícias, descrições) */
+.rich { line-height: 1.75; color: #334155; }
+.rich > * + * { margin-top: 1rem; }
+.rich h2, .rich h3 { font-family: "Playfair Display", Georgia, serif; color: #062173; font-weight: 600; margin-top: 1.75rem; }
+.rich h2 { font-size: 1.5rem; }
+.rich h3 { font-size: 1.25rem; }
+.rich ul { list-style: disc; padding-left: 1.5rem; }
+.rich ol { list-style: decimal; padding-left: 1.5rem; }
+.rich a { color: #062173; text-decoration: underline; text-decoration-color: #D9AF0D; text-underline-offset: 3px; }
+.rich blockquote { border-left: 4px solid #D9AF0D; padding-left: 1rem; color: #475569; font-style: italic; }
+.rich strong { color: #041656; }
+
+/* Padrão de cruzes discreto nos banners */
+.hero-cross {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Cpath d='M54 30h12v24h24v12H66v24H54V66H30V54h24z' fill='%23D9AF0D'/%3E%3C/svg%3E");
+    background-size: 120px 120px;
+}
+
+/* Visualizador de fotos */
+.lightbox { background: transparent; border: 0; padding: 0; max-width: 96vw; max-height: 96vh; overflow: visible; }
+.lightbox::backdrop { background: rgba(2, 13, 56, .92); }
+.lightbox img { max-width: 96vw; max-height: 84vh; border-radius: .5rem; display: block; margin: 0 auto; }
+.lightbox-caption { color: #fff; text-align: center; margin-top: .75rem; }
+.lightbox-close { position: absolute; top: -2.5rem; right: 0; background: #D9AF0D; color: #041656; border: 0; width: 2.25rem; height: 2.25rem; border-radius: 9999px; font-size: 1.5rem; line-height: 1; cursor: pointer; }
+
+@media print {
+    header, footer, .no-print { display: none !important; }
+}
